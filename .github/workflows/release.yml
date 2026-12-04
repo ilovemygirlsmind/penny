@@ -1,10 +1,12 @@
 # Builds the Windows installer + portable app on GitHub's Windows machines
-# whenever a version tag (v1.2.3) is pushed, and attaches them to a Release.
+# whenever a Release is published (or a v1.2.3 tag is pushed), and attaches
+# them to that Release.
 name: release
 on:
+  release:
+    types: [published]
   push:
     tags: ['v*']
-  workflow_dispatch:
 permissions:
   contents: write
 jobs:
