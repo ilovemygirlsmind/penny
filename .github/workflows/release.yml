@@ -1,0 +1,23 @@
+# Builds the Windows installer + portable app on GitHub's Windows machines
+# whenever a version tag (v1.2.3) is pushed, and attaches them to a Release.
+name: release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx electron-builder --win nsis portable --x64 --publish never
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/Penny-Setup.exe
+            dist/Penny-Portable.exe

@@ -1,0 +1,38 @@
+{
+  "name": "penny",
+  "version": "1.0.0",
+  "description": "Penny: a quiet, distraction-free place to write. Everything stays on your machine.",
+  "author": "Sethy Ferreira",
+  "license": "MIT",
+  "homepage": "https://github.com/ilovemygirlsmind/penny",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.ilovemygirlsmind.penny",
+    "productName": "Penny",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["index.html", "version.json", "desktop/**", "vendor/**", "build/icon.png", "LICENSE"],
+    "asar": true,
+    "fileAssociations": [{ "ext": ["md", "markdown"], "name": "Markdown", "role": "Editor" }],
+    "win": { "target": ["nsis", "portable"], "icon": "build/icon.ico" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Penny",
+      "artifactName": "Penny-Setup.${ext}"
+    },
+    "portable": { "artifactName": "Penny-Portable.${ext}" },
+    "mac": { "target": ["dmg"], "category": "public.app-category.productivity", "artifactName": "Penny-${arch}.${ext}" },
+    "linux": { "target": ["AppImage"], "category": "Office", "artifactName": "Penny.${ext}" }
+  }
+}

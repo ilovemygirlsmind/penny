@@ -1,0 +1,16 @@
+{
+ "version": "1.0.0",
+ "shell": 1,
+ "files": {
+  "index.html": "d5580a035cca29f53874a08e11c78f874fbde975ee86924434b8c89b59878636",
+  "vendor/fonts/NOTICE.md": "47ed2b9f1783a25a597f37c463325e402a17b35741d9b5841bfbdc87e51ed862",
+  "vendor/fonts/ibm-plex-mono-latin-400-italic.woff2": "0840095faae86403735a8c04014b72cb29e7923646b222b360b7e8252932e4e3",
+  "vendor/fonts/ibm-plex-mono-latin-400-normal.woff2": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+  "vendor/fonts/ibm-plex-mono-latin-600-italic.woff2": "42a8ca72a19c5ee1612ac3e35f52d08f34a09856c9466dc87a21101ad230ed6b",
+  "vendor/fonts/ibm-plex-mono-latin-600-normal.woff2": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
+  "vendor/fonts/instrument-sans-latin-wght-italic.woff2": "77210cdde0281b5ecb0d592e063a98656f1bc36993a3b98f506eb91ff4a433a5",
+  "vendor/fonts/instrument-sans-latin-wght-normal.woff2": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+  "vendor/fonts/newsreader-latin-opsz-italic.woff2": "5dfcd10d24af8c82927ba57f7983dd997f7b200594c09c35a1b1ed9fc4597506",
+  "vendor/fonts/newsreader-latin-opsz-normal.woff2": "6e4f2958c3a7c4a80acde4e5a679abe7e01bc1e30b92be3c7a8b696ef401d101"
+ }
+}
